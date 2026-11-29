@@ -1,0 +1,20 @@
+{
+  "best": {
+    "score": 100,
+    "hp_lost": 3.0,
+    "time": 90.14948797225952,
+    "levels_completed": 5,
+    "kills": 73,
+    "accuracy": 73.48367029548989
+  },
+  "statistics": {
+    "time": 291.7800643444061,
+    "score": 208,
+    "levels_completed": 12,
+    "kills": 168,
+    "bullets_hit": 2095,
+    "bullets_fired": 3153,
+    "hp_lost": 7.5,
+    "deaths": 0
+  }
+}
