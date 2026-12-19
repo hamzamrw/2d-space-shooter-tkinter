@@ -86,3 +86,14 @@ class SpravcaDat:
     def data_wipe(self):
         with open(self.data_json, 'w', encoding='utf8') as data:
             json.dump(self.clean_data, data, indent=2)
+
+        with open(self.saves_txt, 'w', encoding='utf8') as sub:
+            sub.write(
+                'DÁTUM A ČAS          | SKÓRE | LVL | ZABITÍ | STRATA HP | ČAS (m) | PRESNOSŤ\n'
+                '----------------------------------------------------------------------------\n'
+            )
+
+
+if __name__ == '__main__':
+    data_manager = SpravcaDat()
+    data_manager.data_wipe()
