@@ -1,20 +1,20 @@
 {
   "best": {
-    "score": 8,
+    "score": 0,
     "hp_lost": 999,
     "time": 99999,
-    "levels_completed": 4,
-    "kills": 50,
+    "levels_completed": 0,
+    "kills": 0,
     "accuracy": 0
   },
   "statistics": {
-    "time": 108.5185477733612,
-    "score": 8,
-    "levels_completed": 4,
-    "kills": 50,
-    "bullets_hit": 513,
-    "bullets_fired": 866,
-    "hp_lost": 7.5,
-    "deaths": 17
+    "time": 0,
+    "score": 0,
+    "levels_completed": 0,
+    "kills": 0,
+    "bullets_hit": 0,
+    "bullets_fired": 0,
+    "hp_lost": 0,
+    "deaths": 0
   }
 }
