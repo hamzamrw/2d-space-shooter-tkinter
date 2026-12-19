@@ -46,7 +46,7 @@ class Nepriatel:
             'Frigate': 90,
             'Scout': 120,
         }
-        ships = Pomocky.strihaj(f'lode_obrazky/Nepriatelia/Weapons/PNGs/{typ}.png', 
+        ships = Pomocky.strihaj(Pomocky.project_path('lode_obrazky', 'Nepriatelia', 'Weapons', 'PNGs', f'{typ}.png'), 
                                                                     frames[typ])
         self.health = self.max_health[typ] * 5
         self.cooldown = (self.default_cooldown[typ] + random.randint(10, 200))//3
@@ -59,8 +59,8 @@ class Nepriatel:
         self.ship = self.canvas.create_image(self.x, self.y, image=self.anim[0], anchor='center',
                                             tag='nepriatel')
         
-        death_ships = Pomocky.strihaj('lode_obrazky/Nepriatelia/Destruction/' +
-                                        f'PNGs/{typ}.png', death_frames[typ])
+        death_ships = Pomocky.strihaj(Pomocky.project_path(
+            'lode_obrazky', 'Nepriatelia', 'Destruction', 'PNGs', f'{typ}.png'), death_frames[typ])
         for lod in death_ships:
             lod = lod.resize(resize.get(typ, lod.size))
             lod = lod.rotate(rotate.get(typ, 0))

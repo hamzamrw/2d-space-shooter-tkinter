@@ -1,6 +1,11 @@
+import os
 from PIL import Image, ImageTk
 
 class Pomocky:
+    @staticmethod
+    def project_path(*parts):
+        project_dir = os.path.dirname(os.path.abspath(__file__))
+        return os.path.join(project_dir, *parts)
 
     @staticmethod
     def strihaj(obr, n): #7

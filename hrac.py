@@ -16,7 +16,7 @@ class Hrac:
         self.dead = False
 
         self.strely_obrazky = []
-        strely_obrazky = Pomocky.strihaj('lode_obrazky/Ship/Projektily/PNGs/Ray.png', 4)
+        strely_obrazky = Pomocky.strihaj(Pomocky.project_path('lode_obrazky', 'Ship', 'Projektily', 'PNGs', 'Ray.png'), 4)
         for obr in strely_obrazky:
             obr = Pomocky.trim_obrazok(obr)
             self.strely_obrazky.append(ImageTk.PhotoImage(obr))
@@ -27,7 +27,7 @@ class Hrac:
         self.x = width//2
         self.y = height-96
 
-        ships = Pomocky.strihaj(f'lode_obrazky/Ship/Weapons/PNGs/Fighter.png', 28)
+        ships = Pomocky.strihaj(Pomocky.project_path('lode_obrazky', 'Ship', 'Weapons', 'PNGs', 'Fighter.png'), 28)
         for lod in ships:
             lod = Pomocky.trim_obrazok(lod)
             self.anim.append(ImageTk.PhotoImage(lod))
@@ -35,7 +35,7 @@ class Hrac:
         self.ship = self.canvas.create_image(self.x, self.y, 
                                             image=self.anim[0], anchor='center')
         
-        death_ships = Pomocky.strihaj(f'lode_obrazky/Ship/Destruction/PNGs/Fighter.png', 18)
+        death_ships = Pomocky.strihaj(Pomocky.project_path('lode_obrazky', 'Ship', 'Destruction', 'PNGs', 'Fighter.png'), 18)
         for lod in death_ships:
             lod = Pomocky.trim_obrazok(lod)
             self.anim_death.append(ImageTk.PhotoImage(lod))

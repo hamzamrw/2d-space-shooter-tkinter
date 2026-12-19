@@ -1,10 +1,12 @@
 import json
 from datetime import datetime
 
+from pomocky import Pomocky
+
 class SpravcaDat:
     def __init__(self):
-        self.data_json = 'game_log/data.json'
-        self.saves_txt = 'game_log/saves.txt'
+        self.data_json = Pomocky.project_path('game_log', 'data.json')
+        self.saves_txt = Pomocky.project_path('game_log', 'saves.txt')
         self.clean_data = {
     "best": {
     "score": 0,
@@ -92,8 +94,3 @@ class SpravcaDat:
                 'DÁTUM A ČAS          | SKÓRE | LVL | ZABITÍ | STRATA HP | ČAS (m) | PRESNOSŤ\n'
                 '----------------------------------------------------------------------------\n'
             )
-
-
-if __name__ == '__main__':
-    data_manager = SpravcaDat()
-    data_manager.data_wipe()

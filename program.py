@@ -14,7 +14,7 @@ class Program:
         
         self.win = tkinter.Tk()
         self.win.title('Vesmír')
-        self.win.iconphoto(True, tkinter.PhotoImage(file='obrazky/ikona.png'))
+        self.win.iconphoto(True, tkinter.PhotoImage(file=str(Pomocky.project_path('obrazky', 'ikona.png'))))
         self.spravca = SpravcaDat()
 
         self.width = 1280
@@ -242,7 +242,7 @@ PRESNOSŤ:'''
         self.canvas.delete('BUTTON_TITLE')
         # MENO
         self.canvas.create_text(self.width // 2, int(self.height * 0.05),
-                                text='Hamza Aboelsaad',
+                                text='Hamza',
                                 font=('Verdana', 35, 'bold'), 
                                 fill='#FFF1C6',
                                 tags='TITLE',
@@ -502,9 +502,9 @@ Tip: stále sa hýbaj, aby si sa vyhol paľbe nepriateľov.'''
 
     def create_healthbar(self, hrac):
         health = hrac.health
-        HEART = Image.open('obrazky/heart.png')
-        HALF_HEART = Image.open('obrazky/half_heart.png')
-        EMPTY_HEART = Image.open('obrazky/empty_heart.png')
+        HEART = Image.open(Pomocky.project_path('obrazky', 'heart.png'))
+        HALF_HEART = Image.open(Pomocky.project_path('obrazky', 'half_heart.png'))
+        EMPTY_HEART = Image.open(Pomocky.project_path('obrazky', 'empty_heart.png'))
 
         srdce = Image.new('RGBA', (500, 100), (0, 0, 0, 0))
         
@@ -662,7 +662,8 @@ Tip: stále sa hýbaj, aby si sa vyhol paľbe nepriateľov.'''
 
     def create_enemy_bullet(self):
         self.enemy_bullet_images = []
-        enemy_bullets = Pomocky.strihaj('lode_obrazky/Nepriatelia/Projectiles/PNGs/Ray.png', 4)
+        enemy_bullets = Pomocky.strihaj(Pomocky.project_path(
+            'lode_obrazky', 'Nepriatelia', 'Projectiles', 'PNGs', 'Ray.png'), 4)
         for bullet in enemy_bullets:
             bullet = Pomocky.trim_obrazok(bullet)
             self.enemy_bullet_images.append(ImageTk.PhotoImage(bullet))
